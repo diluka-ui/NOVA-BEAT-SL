@@ -395,3 +395,26 @@ transition-duration: .01ms !important;
 animation-duration: .01ms !important;
 }
 }
+/* STATUS STATES */
+
+.message.success {
+  color: var(--green);
+}
+
+.message.error {
+  color: #ff9a9a;
+}
+
+.result-card.success {
+  border-color: rgba(66,255,173,.4);
+}
+
+.result-card.error {
+  border-color: rgba(255,130,130,.45);
+}
+
+.result-card.error .result-icon {
+  color: #ff9a9a;
+  background: rgba(255,130,130,.12);
+  border-color: rgba(255,130,130,.3);
+}
