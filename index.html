@@ -1,8 +1,10 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080d12">
+  <meta name="theme-color" content="#050b10">
+  <meta name="description" content="Check links for media you own or have permission to download.">
   <title>SHADOW DOWNLOADER</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -10,44 +12,55 @@
   <header class="header">
     <a class="logo" href="#">SHADOW<span>DL</span></a>
     <div class="status"><i></i> SYSTEM ONLINE</div>
-  </header>  <main class="container">
+  </header>
+
+  <main class="container">
     <section class="hero">
       <div class="badge">MULTI-PLATFORM MEDIA TOOL</div>
       <h1>DOWNLOAD<br><span>YOUR MEDIA.</span></h1>
-      <p>Paste a link to check media availability for content you own or have permission to download.</p>  <div class="platforms">
-    <span>YouTube</span>
-    <span>TikTok</span>
-    <span>Facebook</span>
-    <span>Instagram</span>
-  </div>
+      <p>Paste a link to check media availability for content you own or have permission to download.</p>
 
-  <div class="input-box">
-    <input id="videoUrl" type="url" placeholder="Paste your video link here...">
-    <button id="pasteBtn">PASTE</button>
-  </div>
+      <div class="platforms">
+        <span>YouTube</span>
+        <span>TikTok</span>
+        <span>Facebook</span>
+        <span>Instagram</span>
+      </div>
 
-  <button class="analyze-btn" id="analyzeBtn">ANALYZE LINK <span>→</span></button>
-  <div id="message" class="message" aria-live="polite"></div>
-</section>
+      <div class="input-box">
+        <input id="videoUrl" type="url" placeholder="Paste your video link here...">
+        <button id="pasteBtn">PASTE</button>
+      </div>
 
-<section class="result-card" id="result">
-  <div class="result-icon">▶</div>
-  <div>
-    <h3>MEDIA CHECK</h3>
-    <p id="resultText">Your link status will appear here.</p>
-  </div>
-</section>
+      <label class="consent">
+        <input type="checkbox" id="consent">
+        <span>I own this file or have permission to download it.</span>
+      </label>
 
-<section class="features">
-  <h2>BUILT FOR SIMPLE WORKFLOWS</h2>
-  <div class="feature-grid">
-    <article><b>01</b><h3>Multi Platform</h3><p>Recognize supported social media links.</p></article>
-    <article><b>02</b><h3>Link Validation</h3><p>Check whether a link looks valid.</p></article>
-    <article><b>03</b><h3>Mobile Ready</h3><p>Designed for phones and tablets.</p></article>
-  </div>
-</section>
+      <button class="analyze-btn" id="analyzeBtn">ANALYZE LINK <span>→</span></button>
+      <div id="message" class="message" aria-live="polite"></div>
+    </section>
 
-  </main>  <footer>SHADOW DOWNLOADER <span>V1.0</span> · 2026</footer>
+    <section class="result-card" id="result">
+      <div class="result-icon">▶</div>
+      <div>
+        <h3>MEDIA CHECK</h3>
+        <p id="resultText">Your link status will appear here.</p>
+        <a id="downloadLink" class="download-link" href="#" target="_blank" rel="noopener noreferrer" hidden>OPEN / DOWNLOAD FILE</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>BUILT FOR SIMPLE WORKFLOWS</h2>
+      <div class="feature-grid">
+        <article><b>01</b><h3>Multi Platform</h3><p>Recognize supported social media links.</p></article>
+        <article><b>02</b><h3>Link Validation</h3><p>Check whether a link looks valid.</p></article>
+        <article><b>03</b><h3>Mobile Ready</h3><p>Designed for phones and tablets.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>SHADOW DOWNLOADER <span>V1.0</span> · 2026</footer>
   <script src="js/script.js"></script>
 </body>
 </html>
