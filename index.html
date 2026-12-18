@@ -4,63 +4,55 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#050b10">
-  <meta name="description" content="Check links for media you own or have permission to download.">
-  <title>SHADOW DOWNLOADER</title>
+  <meta name="description" content="Listen to and download songs shared with the artists' permission.">
+  <title>SHADOW MUSIC</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="header">
-    <a class="logo" href="#">SHADOW<span>DL</span></a>
+    <a class="logo" href="#">SHADOW<span>MUSIC</span></a>
     <div class="status"><i></i> SYSTEM ONLINE</div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <div class="badge">MULTI-PLATFORM MEDIA TOOL</div>
-      <h1>DOWNLOAD<br><span>YOUR MEDIA.</span></h1>
-      <p>Paste a link to check media availability for content you own or have permission to download.</p>
-
-      <div class="platforms">
-        <span>YouTube</span>
-        <span>TikTok</span>
-        <span>Facebook</span>
-        <span>Instagram</span>
-      </div>
+      <div class="badge">ARTIST-APPROVED MUSIC</div>
+      <h1>LISTEN.<br><span>DOWNLOAD.</span></h1>
+      <p>Songs shared on this site with the permission of the artists. Play online or download for your personal listening.</p>
 
       <div class="input-box">
-        <input id="videoUrl" type="url" placeholder="Paste your video link here...">
-        <button id="pasteBtn">PASTE</button>
+        <input id="searchInput" type="text" enterkeyhint="search" autocomplete="off" placeholder="Search by song or artist...">
+        <button id="clearBtn" type="button">CLEAR</button>
       </div>
 
-      <label class="consent">
-        <input type="checkbox" id="consent">
-        <span>I own this file or have permission to download it.</span>
-      </label>
-
-      <button class="analyze-btn" id="analyzeBtn">ANALYZE LINK <span>→</span></button>
       <div id="message" class="message" aria-live="polite"></div>
     </section>
 
-    <section class="result-card" id="result">
-      <div class="result-icon">▶</div>
-      <div>
-        <h3>MEDIA CHECK</h3>
-        <p id="resultText">Your link status will appear here.</p>
-        <a id="downloadLink" class="download-link" href="#" target="_blank" rel="noopener noreferrer" hidden>OPEN / DOWNLOAD FILE</a>
-      </div>
+    <section class="player" id="player" hidden>
+      <h3 id="nowTitle"></h3>
+      <p id="nowArtist"></p>
+      <audio id="audio" controls preload="none"></audio>
     </section>
 
+    <section class="song-list" id="songList" aria-label="Songs"></section>
+
     <section class="features">
-      <h2>BUILT FOR SIMPLE WORKFLOWS</h2>
+      <h2>BUILT FOR SIMPLE LISTENING</h2>
       <div class="feature-grid">
-        <article><b>01</b><h3>Multi Platform</h3><p>Recognize supported social media links.</p></article>
-        <article><b>02</b><h3>Link Validation</h3><p>Check whether a link looks valid.</p></article>
-        <article><b>03</b><h3>Mobile Ready</h3><p>Designed for phones and tablets.</p></article>
+        <article><b>01</b><h3>Listen Online</h3><p>Play songs right in your browser.</p></article>
+        <article><b>02</b><h3>Easy Download</h3><p>Save songs for your personal listening.</p></article>
+        <article><b>03</b><h3>Artist Approved</h3><p>Songs are shared with the artists' permission.</p></article>
       </div>
     </section>
   </main>
 
-  <footer>SHADOW DOWNLOADER <span>V1.0</span> · 2026</footer>
+  <footer>
+    SHADOW MUSIC <span>V1.0</span> · 2026
+    <p class="takedown">
+      Artist or rights holder? To request removal of a song,
+      <a href="https://github.com/diluka-ui/SHADOW-DOWNLOADER/issues" target="_blank" rel="noopener noreferrer">contact the site owner</a>.
+    </p>
+  </footer>
   <script src="js/script.js"></script>
 </body>
 </html>
