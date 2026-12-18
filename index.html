@@ -9,50 +9,54 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="header">
+  <header class="topbar">
     <a class="logo" href="#">NOVA<span>BEAT</span> SL</a>
-    <div class="status"><i></i> SYSTEM ONLINE</div>
+    <div class="search" id="searchBox">
+      <input id="searchInput" type="text" enterkeyhint="search" autocomplete="off"
+             placeholder="Search songs or artists" aria-label="Search songs or artists">
+      <button class="clear" id="clearBtn" type="button" aria-label="Clear search">✕</button>
+    </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <div class="badge">ARTIST-APPROVED MUSIC</div>
-      <h1>LISTEN.<br><span>DOWNLOAD.</span></h1>
+      <div class="eyebrow">ARTIST-APPROVED MUSIC</div>
+      <h1>Listen.<br><span>Download.</span></h1>
       <p>Songs shared on this site with the permission of the artists. Play online or download for your personal listening.</p>
-
-      <div class="input-box">
-        <input id="searchInput" type="text" enterkeyhint="search" autocomplete="off" placeholder="Search by song or artist...">
-        <button id="clearBtn" type="button">CLEAR</button>
-      </div>
-
-      <div id="message" class="message" aria-live="polite"></div>
     </section>
 
-    <section class="player" id="player" hidden>
-      <h3 id="nowTitle"></h3>
-      <p id="nowArtist"></p>
-      <audio id="audio" controls preload="none"></audio>
-    </section>
-
-    <section class="song-list" id="songList" aria-label="Songs"></section>
-
-    <section class="features">
-      <h2>BUILT FOR SIMPLE LISTENING</h2>
-      <div class="feature-grid">
-        <article><b>01</b><h3>Listen Online</h3><p>Play songs right in your browser.</p></article>
-        <article><b>02</b><h3>Easy Download</h3><p>Save songs for your personal listening.</p></article>
-        <article><b>03</b><h3>Artist Approved</h3><p>Songs are shared with the artists' permission.</p></article>
-      </div>
-    </section>
+    <div class="chips" id="chips" hidden></div>
+    <p class="status-line" id="status" aria-live="polite"></p>
+    <section class="track-list" id="trackList" aria-label="Songs"></section>
   </main>
 
+  <div class="player" id="player" hidden>
+    <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek">
+    <div class="player-row">
+      <div id="pCover"></div>
+      <div class="p-meta">
+        <strong id="pTitle"></strong>
+        <span id="pArtist"></span>
+      </div>
+      <div class="p-controls">
+        <button class="ctrl ctrl-prev" id="prevBtn" type="button" aria-label="Previous song"></button>
+        <button class="ctrl main" id="playBtn" type="button" aria-label="Play"></button>
+        <button class="ctrl" id="nextBtn" type="button" aria-label="Next song"></button>
+      </div>
+      <div class="p-time"><span id="tCur">0:00</span> / <span id="tDur">0:00</span></div>
+      <a class="dl" id="pDownload" href="#" download aria-label="Download this song"></a>
+    </div>
+    <audio id="audio" preload="none"></audio>
+  </div>
+
   <footer>
-    NOVA BEAT SL <span>V1.0</span> · 2026
+    <div>NOVA BEAT SL <span>V1.0</span> · 2026</div>
     <p class="takedown">
       Artist or rights holder? To request removal of a song,
       <a href="https://github.com/diluka-ui/NOVA-BEAT-SL/issues" target="_blank" rel="noopener noreferrer">contact the site owner</a>.
     </p>
   </footer>
+
   <script src="js/script.js"></script>
 </body>
 </html>

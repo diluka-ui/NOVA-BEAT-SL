@@ -3,6 +3,9 @@
     "title": "Song Name",
     "artist": "Artist Name",
     "file": "my-song.mp3",
+    "cover": "my-song.jpg",
+    "genre": "Pop",
+    "year": 2026,
     "license": "Shared with the artist's permission",
     "source": "https://artist-page-link"
   }
